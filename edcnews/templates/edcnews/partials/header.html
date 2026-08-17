@@ -22,7 +22,6 @@
                 <i class="fa-solid fa-magnifying-glass"></i>
             </a>
         </div>
-
         <div class="search-bar" id="search-bar">
             <form action="{% url 'news:search' %}" method="get">
                 <input type="text" name="q" placeholder="Buscar..." class="search-input">
@@ -31,7 +30,24 @@
                 </button>
             </form>
         </div>
-        
+
+        {% if user.is_authenticated %}
+            <ul class="user_info">
+                <li>
+                    <a href="{% url 'authors:dashboard' %}">Dashboard</a>
+                </li>
+            </ul>
+        {% else %}
+            <ul class="user_info">
+                <li>
+                    <a href="{% url 'authors:login' %}">Login</a>
+                </li>
+                <li>
+                    <a href="{% url 'authors:register' %}">Register</a>
+                </li>    
+            </ul>
+        {% endif %}
+            
         
         <ul class="menu-links">
             <li><a href="{% url 'news:about' %}">Sobre</a></li>

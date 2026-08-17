@@ -75,7 +75,6 @@ class Noticia(models.Model):
             self.conteudo,
             tags=allowed_tags,
             attributes=allowed_attrs,
-            styles=allowed_styles,
             strip=True,
         )
 

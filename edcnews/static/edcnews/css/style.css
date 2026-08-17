@@ -98,6 +98,24 @@ body {
   color: #fff;
 }
 
+.user_info {
+  list-style: none;
+  display: flex;
+  gap: 1.5rem;
+}
+
+.user_info li a {
+  text-decoration: none;
+  color: #000;
+  font-size: 1rem;
+  transition: color 0.3s;
+}
+
+.user_info li a:hover {
+  color: #fff;
+}
+
+
 /* REDES SOCIAIS */
 .social ul {
   list-style: none;
